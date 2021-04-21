@@ -1,5 +1,5 @@
+#### ERD는 👉 [여기](https://github.com/f-lab-edu/sell-everything/wiki/ERD)에서 확인하실 수 있습니다.
 #### DB에 저장될 table의 스키마를 나타냅니다.
-#### 
 
 
 ---
