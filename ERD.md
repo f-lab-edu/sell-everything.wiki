@@ -1,3 +1,3 @@
-#### 데이터들의 간략한 관계도를 나타냅니다.
+#### DB 스키마의 관계를 나타냅니다.
 
 ## Entity Relationship Diagram(ERD)
