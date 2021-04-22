@@ -6,7 +6,7 @@
 <br/>
 <br/>
 
-> ### Member
+> ### tb_member
 > #### 사용자 스키마  
 > Sell Everything 사용자의 데이터를 정의합니다.
 
