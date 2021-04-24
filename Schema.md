@@ -76,7 +76,7 @@
 
 <br/>
 
-**9. updatedAt(DATETIME)**
+**10. updatedAt(DATETIME)**
 
     사용자 정보 수정 일시를 나타냅니다.
     데이터 수정시 CURRENT_TIMESTAMP로 수정됩니다.
