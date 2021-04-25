@@ -13,11 +13,11 @@
 
 <br/>
 
-&nbsp;&nbsp;&nbsp;&nbsp;<img src = "https://postfiles.pstatic.net/MjAyMTA0MjJfMjg1/MDAxNjE5MDc4NDQyMDY0.fhNYXdwmkmjarz7i9kQQibcaVaVAFLgg0O-yPfh2G9cg.wtaDNitnDfdoupEPu7UIRivLic93hPYcanNb3GEU9Akg.PNG.souljit1/tb_member.PNG?type=w966" width="300px">
+&nbsp;&nbsp;&nbsp;&nbsp;<img src = "https://postfiles.pstatic.net/MjAyMTA0MjVfNyAg/MDAxNjE5MzI3NzQyOTc5.2TSjJsfmb-OBLBS73SUgg14LKReyJS4SJmpp_gpew2Yg.H3rLscDl6WbNEIBlcvZ9dgQULk7tK7aQm5P69svoxN4g.PNG.souljit1/tb_member.PNG?type=w966" width="300px">
 
 <br/>
 
-**1. memberNo(INT)**
+**1. id(INT)**
 
     사용자를 구별하는 pk입니다.
 
