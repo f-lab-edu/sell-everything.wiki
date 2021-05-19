@@ -113,8 +113,36 @@
 
 <br/>
 
-**4. postImageSource(String)**
+**4. postItemPrice(Int)**
 
-    게시글의 이미지를 저장하는 데이터입니다.
+    게시글의 상품 가격을 나타내는 데이터입니다.
+
+<br/>
+
+**5. postItemName(Int)**
+
+    게시글의 상품 이름을 나타내는 데이터입니다.
+
+<br/>
+
+**6. createdAt(DATETIME)**
+
+    게시글 생성 일시를 나타냅니다.
+    데이터 생성시 CURRENT_TIMESTAMP로 초기화됩니다.
+
+<br/>
+
+**7. updatedAt(DATETIME)**
+
+    게시글 정보 수정 일시를 나타냅니다.
+    데이터 수정시 CURRENT_TIMESTAMP로 수정됩니다.
+
+<br/>
+
+**8. memberIdFk(Int)**
+
+    tb_member의 id를 참조하는 fk입니다.
+    한 명의 member가 여러 개의 post를 소유할 수 있으므로,
+    tb_member id를 참조합니다.
 
 <br/>
