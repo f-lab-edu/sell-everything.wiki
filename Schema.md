@@ -7,13 +7,13 @@
 <br/>
 <br/>
 
-> ### Member
+> ### tb_member
 > #### 사용자 스키마  
 > Sell Everything 사용자의 데이터를 정의합니다.
 
 <br/>
 
-&nbsp;&nbsp;&nbsp;&nbsp;<img src = "https://postfiles.pstatic.net/MjAyMTA0MjVfNyAg/MDAxNjE5MzI3NzQyOTc5.2TSjJsfmb-OBLBS73SUgg14LKReyJS4SJmpp_gpew2Yg.H3rLscDl6WbNEIBlcvZ9dgQULk7tK7aQm5P69svoxN4g.PNG.souljit1/tb_member.PNG?type=w966" width="300px">
+&nbsp;&nbsp;&nbsp;&nbsp;<img src = "https://github.com/f-lab-edu/sell-everything/blob/develop/constants/image/schema/tb_member.PNG?raw=true" width="300px">
 
 <br/>
 
@@ -80,5 +80,41 @@
 
     사용자 정보 수정 일시를 나타냅니다.
     데이터 수정시 CURRENT_TIMESTAMP로 수정됩니다.
+
+<br/>
+<br/>
+<br/>
+
+> ### tb_post
+> #### 게시글(판매/구매글) 스키마  
+> 판매 또는 구매 의사 게시글 데이터를 정의합니다.
+
+<br/>
+
+&nbsp;&nbsp;&nbsp;&nbsp;<img src = "https://github.com/f-lab-edu/sell-everything/blob/develop/constants/image/schema/tb_post.PNG?raw=true" width="300px">
+
+<br/>
+
+**1. id(INT)**
+
+    게시글을 구별하는 pk입니다.
+
+<br/>
+
+**2. postTitle(String)**
+
+    게시글의 제목을 저장하는 데이터입니다.
+
+<br/>
+
+**3. postContents(String)**
+
+    게시글의 내용을 저장하는 데이터입니다.
+
+<br/>
+
+**4. postImageSource(String)**
+
+    게시글의 이미지를 저장하는 데이터입니다.
 
 <br/>
