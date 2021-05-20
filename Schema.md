@@ -17,7 +17,7 @@
 
 <br/>
 
-**1. id(INT)**
+**1. id(Int)**
 
     사용자를 구별하는 pk입니다.
 
@@ -95,7 +95,7 @@
 
 <br/>
 
-**1. id(INT)**
+**1. id(Int)**
 
     게시글을 구별하는 pk입니다.
 
@@ -144,5 +144,87 @@
     tb_member의 id를 참조하는 fk입니다.
     한 명의 member가 여러 개의 post를 소유할 수 있으므로,
     tb_member id를 참조합니다.
+
+<br/>
+
+> ### tb_comment
+> #### 댓글 스키마  
+> 게시글에 작성되는 댓글 데이터를 정의합니다.  
+
+<br/>
+
+&nbsp;&nbsp;&nbsp;&nbsp;<img src = "https://github.com/f-lab-edu/sell-everything/blob/develop/constants/image/schema/tb_comment.PNG?raw=true" width="300px">
+
+<br/>
+
+**1. memberIdFk(Int)**
+
+    댓글 작성자의 Foreign key입니다.  
+    postIdFk와 조합하여 pk를 구성합니다.  
+
+<br/>
+
+**2. postIdFk(Int)**
+
+    게시글의 Foreign key입니다.
+    memberIdFk와 조합하여 pk를 구성합니다.  
+
+<br/>
+
+**3. commentContents(String)**
+
+    댓글의 내용을 저장하는 데이터입니다.
+
+<br/>
+
+**4. createdAt(DATETIME)**
+
+    댓글 생성 일시를 나타냅니다.
+    데이터 생성시 CURRENT_TIMESTAMP로 초기화됩니다.
+
+<br/>
+
+**5. updatedAt(DATETIME)**
+
+    댓글 정보 수정 일시를 나타냅니다.
+    데이터 수정시 CURRENT_TIMESTAMP로 수정됩니다.
+
+<br/>
+
+
+> ### tb_like  
+> #### 좋아요 스키마  
+> 게시글의 좋아요 데이터를 정의합니다.
+
+<br/>
+
+&nbsp;&nbsp;&nbsp;&nbsp;<img src = "https://github.com/f-lab-edu/sell-everything/blob/develop/constants/image/schema/tb_like.PNG?raw=true" width="300px">
+
+<br/>
+
+**1. memberIdFk(Int)**
+
+    좋아요를 누른 사용자의 Foreign key입니다.  
+    postIdFk와 조합하여 pk를 구성합니다.
+<br/>
+
+**2. postIdFk(Int)**
+
+    좋아요를 받은 게시글의 Foreign key입니다.  
+    memberIdFk와 조합하여 pk를 구성합니다.  
+
+<br/>
+
+**3. createdAt(DATETIME)**
+
+    좋아요 생성 일시를 나타냅니다.
+    데이터 생성시 CURRENT_TIMESTAMP로 초기화됩니다.
+
+<br/>
+
+**4. updatedAt(DATETIME)**
+
+    좋아요 정보 수정 일시를 나타냅니다.
+    데이터 수정시 CURRENT_TIMESTAMP로 수정됩니다.
 
 <br/>
