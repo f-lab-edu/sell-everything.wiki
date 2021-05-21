@@ -125,6 +125,13 @@
 
 <br/>
 
+**6. postCategory(ENUM(category))**
+
+    게시글 카테고리를 나타냅니다.
+    Enumeration 타입으로 정의된 카테고리 분류값들만 받을 수 있습니다.
+
+<br/>
+
 **6. createdAt(DATETIME)**
 
     게시글 생성 일시를 나타냅니다.
