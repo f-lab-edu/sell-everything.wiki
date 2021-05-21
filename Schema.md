@@ -132,21 +132,21 @@
 
 <br/>
 
-**6. createdAt(DATETIME)**
+**7. createdAt(DATETIME)**
 
     게시글 생성 일시를 나타냅니다.
     데이터 생성시 CURRENT_TIMESTAMP로 초기화됩니다.
 
 <br/>
 
-**7. updatedAt(DATETIME)**
+**8. updatedAt(DATETIME)**
 
     게시글 정보 수정 일시를 나타냅니다.
     데이터 수정시 CURRENT_TIMESTAMP로 수정됩니다.
 
 <br/>
 
-**8. memberIdFk(Int)**
+**9. memberIdFk(Int)**
 
     tb_member의 id를 참조하는 fk입니다.
     한 명의 member가 여러 개의 post를 소유할 수 있으므로,
