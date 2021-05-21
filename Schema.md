@@ -228,3 +228,46 @@
     데이터 수정시 CURRENT_TIMESTAMP로 수정됩니다.
 
 <br/>
+
+> ### tb_image_source  
+> #### 이미지 스키마  
+> 이미지 주소 데이터를 저장합니다.  
+
+<br/>
+
+&nbsp;&nbsp;&nbsp;&nbsp;<img src = "https://github.com/f-lab-edu/sell-everything/blob/develop/constants/image/schema/tb_image_source.PNG?raw=true" width="300px">
+
+<br/>
+
+**1. id(Int)**
+
+    이미지 데이터를 구별하는 pk입니다.
+
+<br/>
+
+**2. imageSource(String)**
+
+    이미지 주소를 저장하는 데이터입니다.  
+
+<br/>
+
+**3. postIdFk(DATETIME)**
+
+    이미지를 가지는 게시글을 참조하는 Foreign key입니다.  
+    
+<br/>
+
+
+**4. createdAt(DATETIME)**
+
+    이미지 데이터 생성 일시를 나타냅니다.
+    데이터 생성시 CURRENT_TIMESTAMP로 초기화됩니다.
+
+<br/>
+
+**5. updatedAt(DATETIME)**
+
+    이미지 데이터 수정 일시를 나타냅니다.
+    데이터 수정시 CURRENT_TIMESTAMP로 수정됩니다.
+
+<br/>
