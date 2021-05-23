@@ -258,7 +258,7 @@
 
 <br/>
 
-**3. postIdFk(DATETIME)**
+**3. postIdFk(int)**
 
     이미지를 가지는 게시글을 참조하는 Foreign key입니다.  
     
