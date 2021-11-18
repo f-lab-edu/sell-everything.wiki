@@ -1,5 +1,4 @@
-# Naming Rule
-명명 규칙을 정의합니다.
+> 명명 규칙을 정의합니다.
 
 ### Controller
 - XXXList() – 목록 조회 유형의 서비스
